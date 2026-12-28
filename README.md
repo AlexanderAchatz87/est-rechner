@@ -12,6 +12,10 @@ Zeigt vorab, ob bei der österreichischen Einkommensteuer eine Nachzahlung oder 
 - Übrige Beträge eintragen, Ergebnis und Rechenweg ablesen
 - „Daten sichern“ schreibt alle Eingaben in eine Datei, „Daten laden“ holt sie zurück
 
+## Webseite
+
+Der Workflow `.github/workflows/pages.yml` veröffentlicht den Rechner unter https://alexanderachatz87.github.io/est-rechner/. Einmalig nötig: im Repository unter **Settings → Pages → Source** „GitHub Actions“ auswählen. Eingaben bleiben auch dort nur im jeweiligen Browser.
+
 ## Datenschutz
 
 Alles bleibt im Browser (`localStorage`). Es gibt keine Netzwerkzugriffe. Dieses Repository ist öffentlich: keine Bescheide, Lohnzettel oder gesicherten Daten einchecken. `.gitignore` schließt PDFs und `est-daten*.json` aus, Tests verwenden nur erfundene Zahlen.
